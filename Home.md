@@ -7,9 +7,11 @@ Mobileapplikation
 +    Nimmt mithilfe der Kamera Bilder auf. 
 +    Nebst dem Bild, sendet es weitere Informationen zum Server
 +    Erstellt eine Galerie, von den erfassten Bildern
+
 Webapplikation
 +    Erstellt Datenbezogene Graphiken, die nur für Administratoren bestimmt sind.
 +    Kartenausschnitte werden in Zusammenhang mit den Bildinformationen erstellt.
+
 Backend System
 +    Verwaltet und legt Bilder ab. 
 +    Erzeugt eine Verbindung zur Datenbank
